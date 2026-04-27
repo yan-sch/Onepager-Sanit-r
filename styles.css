@@ -644,11 +644,14 @@ input, select, textarea, button { font-family: inherit; }
 }
 
 .service-card--emergency {
-    background: linear-gradient(135deg, var(--red-700) 0%, var(--red-500) 100%);
-    border-color: transparent;
-    color: var(--white);
+    background: var(--white);
+    border-color: var(--red-500);
+    border-width: 2.5px;
 }
-.service-card--emergency:hover { border-color: transparent; }
+.service-card--emergency:hover {
+    border-color: var(--red-600);
+    box-shadow: 0 16px 56px rgba(229,57,53,.18);
+}
 
 .svc-icon {
     width: 54px;
@@ -668,7 +671,11 @@ input, select, textarea, button { font-family: inherit; }
     color: var(--white);
 }
 .service-card--emergency .svc-icon {
-    background: rgba(255,255,255,.2);
+    background: rgba(229,57,53,.1);
+    color: var(--red-500);
+}
+.service-card--emergency:hover .svc-icon {
+    background: var(--red-500);
     color: var(--white);
 }
 
@@ -677,7 +684,6 @@ input, select, textarea, button { font-family: inherit; }
     font-weight: 700;
     margin-bottom: 10px;
 }
-.service-card--emergency h3 { color: var(--white); }
 
 .service-card p {
     font-size: .9rem;
@@ -685,7 +691,6 @@ input, select, textarea, button { font-family: inherit; }
     line-height: 1.7;
     margin-bottom: 20px;
 }
-.service-card--emergency p { color: rgba(255,255,255,.88); }
 
 .svc-link {
     display: inline-flex;
@@ -697,8 +702,12 @@ input, select, textarea, button { font-family: inherit; }
     transition: gap var(--dur);
 }
 .svc-link:hover { gap: 11px; }
-.svc-link--white { color: var(--white); }
-.svc-link--white:hover { opacity: .85; }
+.service-card--emergency .svc-link {
+    color: var(--red-500);
+}
+.service-card--emergency .svc-link:hover {
+    color: var(--red-700);
+}
 
 /* ============================================================
    GALLERY
